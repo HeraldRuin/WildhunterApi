@@ -18,7 +18,9 @@ class HotelManageListResource extends BaseJsonResource
             'status' => $this->resource->status,
             'status_label' => __('hotel.statuses.' . $this->resource->status),
             'updated_at' => $this->resource->updated_at,
-            'location' => LocationResource::make($this->resource->location),
+            'location' => $this->resource->location
+                ? LocationResource::make($this->resource->location)
+                : null,
         ];
     }
 }

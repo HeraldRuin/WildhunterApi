@@ -40,7 +40,9 @@ class HotelManageEditResource extends BaseJsonResource
             'map_lat' => $hotel->map_lat,
             'map_lng' => $hotel->map_lng,
             'location_id' => $hotel->location_id,
-            'location' => LocationResource::make($hotel->location),
+            'location' => $hotel->location
+                ? LocationResource::make($hotel->location)
+                : null,
             'status' => $hotel->status,
             'status_label' => __('hotel.statuses.' . $hotel->status),
             'has_food' => (bool) $hotel->has_food,
