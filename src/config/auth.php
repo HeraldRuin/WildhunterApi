@@ -38,6 +38,11 @@ return [
     */
 
     'guards' => [
+        // Sanctum сначала проверяет session-guard из config/sanctum.php (`web`)
+        'web' => [
+            'driver' => 'session',
+            'provider' => 'users',
+        ],
         'sanctum' => [
             'driver' => 'sanctum',
             'provider' => 'users',
