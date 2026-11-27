@@ -114,9 +114,7 @@ class SaveUserWeaponRequest extends FormRequest
         return [
             'hunter_billet_number' => 'weapon.validation.hunter_billet_number_required',
             'hunter_billet_issuing_authority' => 'weapon.validation.hunter_billet_issuing_authority_required',
-            'hunter_billet_rf_subject' => 'weapon.validation.hunter_billet_rf_subject_required',
             'hunter_billet_issue_date' => 'weapon.validation.hunter_billet_issue_date_required',
-            'identity_document' => 'weapon.validation.identity_document_required',
         ];
     }
 
